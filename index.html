@@ -1,127 +1,235 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mewton Technologies Private Limited</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <style>
-        *{
-            margin:0;
-            padding:0;
-            box-sizing:border-box;
-            font-family:Arial, Helvetica, sans-serif;
-        }
+<title>Mewton Technologies Private Limited</title>
 
-        body{
-            background:#f4f7fb;
-            color:#333;
-        }
+<style>
 
-        .container{
-            max-width:900px;
-            margin:50px auto;
-            background:white;
-            padding:40px;
-            border-radius:12px;
-            box-shadow:0 5px 20px rgba(0,0,0,.08);
-        }
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+}
 
-        h1{
-            color:#0b4d91;
-            text-align:center;
-            margin-bottom:8px;
-        }
+body{
+    background:#f3f6fb;
+    color:#333;
+    line-height:1.6;
+}
 
-        h2{
-            text-align:center;
-            color:#666;
-            margin-bottom:35px;
-            font-weight:normal;
-        }
+.container{
+    max-width:900px;
+    margin:40px auto;
+    padding:20px;
+}
 
-        table{
-            width:100%;
-            border-collapse:collapse;
-        }
+.card{
+    background:#fff;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    overflow:hidden;
+}
 
-        td{
-            padding:14px;
-            border-bottom:1px solid #e5e5e5;
-            vertical-align:top;
-        }
+.header{
+    background:#0b4d91;
+    color:white;
+    padding:35px 25px;
+    text-align:center;
+}
 
-        td:first-child{
-            width:220px;
-            font-weight:bold;
-            color:#0b4d91;
-        }
+.header h1{
+    font-size:34px;
+    margin-bottom:10px;
+}
 
-        .footer{
-            text-align:center;
-            margin-top:35px;
-            color:#777;
-            font-size:14px;
-        }
-    </style>
+.header p{
+    font-size:18px;
+    opacity:.95;
+}
+
+.section{
+    padding:35px 30px;
+}
+
+.section h2{
+    color:#0b4d91;
+    margin-bottom:20px;
+    border-bottom:2px solid #e5e5e5;
+    padding-bottom:10px;
+}
+
+.objective{
+    text-align:justify;
+    color:#555;
+}
+
+.info{
+    display:grid;
+    grid-template-columns:220px 1fr;
+    gap:15px;
+    margin-top:15px;
+    align-items:start;
+}
+
+.label{
+    font-weight:bold;
+    color:#0b4d91;
+}
+
+.value{
+    word-break:break-word;
+}
+
+.footer{
+    background:#f7f7f7;
+    text-align:center;
+    padding:20px;
+    color:#666;
+    font-size:14px;
+}
+
+a{
+    color:#0b4d91;
+    text-decoration:none;
+}
+
+a:hover{
+    text-decoration:underline;
+}
+
+@media(max-width:768px){
+
+.header{
+    padding:28px 20px;
+}
+
+.header h1{
+    font-size:26px;
+}
+
+.header p{
+    font-size:16px;
+}
+
+.section{
+    padding:25px 20px;
+}
+
+.info{
+    grid-template-columns:1fr;
+    gap:6px;
+    margin-bottom:20px;
+}
+
+.label{
+    font-size:15px;
+}
+
+.value{
+    font-size:15px;
+}
+
+}
+
+</style>
+
 </head>
 
 <body>
 
 <div class="container">
 
+<div class="card">
+
+<div class="header">
+
 <h1>Mewton Technologies Private Limited</h1>
 
-<h2>Corporate Profile</h2>
+<p>Corporate Profile</p>
 
-<table>
+</div>
 
-<tr>
-<td>Company Name</td>
-<td>Mewton Technologies Private Limited</td>
-</tr>
+<div class="section">
 
-<tr>
-<td>Objective</td>
-<td>
-Mewton Technologies Private Limited develops technology-driven platforms, 
+<h2>About the Company</h2>
+
+<p class="objective">
+
+Mewton Technologies Private Limited develops technology-driven platforms,
 software applications and digital solutions for the retail, food commerce,
-health, fitness and wellness industries. The Company also enables 
-marketplace solutions, logistics, cloud kitchens, AI-powered systems 
-and operational technologies to improve business efficiency, customer 
+health, fitness and wellness industries. The Company also enables
+marketplace solutions, logistics, cloud kitchens, AI-powered systems and
+operational technologies to improve business efficiency, customer
 experience and industry standardization.
-</td>
-</tr>
 
-<tr>
-<td>Corporate Identification Number (CIN)</td>
-<td>U62013PY2026PTC009740</td>
-</tr>
+</p>
 
-<tr>
-<td>Registered Office</td>
-<td>No.40,Odaikarai Street,RaghavendraNagar,Kurumbapet, Thattanchavady, Pondicherry, Pondicherry- 605009, Pondicherry</td>
-</tr>
+</div>
 
-<tr>
-<td>Email</td>
-<td>mewton.technologies@gmail.com</td>
-</tr>
+<div class="section">
 
-<tr>
-<td>Phone</td>
-<td>+917598385101</td>
-</tr>
+<h2>Company Information</h2>
 
-<tr>
-<td>Website</td>
-<td>https://mewton.in</td>
-</tr>
+<div class="info">
+<div class="label">Company Name</div>
+<div class="value">Mewton Technologies Private Limited</div>
+</div>
 
-</table>
+<div class="info">
+<div class="label">Corporate Identification Number (CIN)</div>
+<div class="value">U62013PY2026PTC009740</div>
+</div>
+
+<div class="info">
+<div class="label">Registered Office</div>
+<div class="value">
+No. 40, Odaikarai Street, Raghavendra Nagar,
+Kurumbapet, Thattanchavady,
+Puducherry - 605009,
+India
+</div>
+</div>
+
+<div class="info">
+<div class="label">Email</div>
+<div class="value">
+<a href="mailto:mewton.technologies@gmail.com">
+mewton.technologies@gmail.com
+</a>
+</div>
+</div>
+
+<div class="info">
+<div class="label">Phone</div>
+<div class="value">
+<a href="tel:+917598385101">
++91 75983 85101
+</a>
+</div>
+</div>
+
+<div class="info">
+<div class="label">Website</div>
+<div class="value">
+<a href="https://mewton.in">
+https://mewton.in
+</a>
+</div>
+</div>
+
+</div>
 
 <div class="footer">
-© 2026 Mewton Technologies Private Limited. All Rights Reserved.
+
+© 2026 Mewton Technologies Private Limited<br>
+All Rights Reserved.
+
+</div>
+
 </div>
 
 </div>
